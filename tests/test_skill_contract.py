@@ -13,6 +13,7 @@ class SkillContractTests(unittest.TestCase):
         forbidden_instructions = (
             "grep UPLOAD_POST_API_KEY",
             "~/.env",
+            "or `.env` file",
             "common project `.env` locations",
         )
         for instruction in forbidden_instructions:

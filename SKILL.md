@@ -10,7 +10,7 @@ Post photos, videos, text, and documents to all major social media platforms usi
 
 ## Setup
 
-- **API Key**: Set `UPLOAD_POST_API_KEY` in your environment or `.env` file
+- **API Key**: Export `UPLOAD_POST_API_KEY` before using this Skill
 - **Service root**: Upload Post at `https://api.upload-post.com/api`
 - **Auth Header**: `Authorization: Apikey <key>`
 - **Docs**: https://docs.upload-post.com
